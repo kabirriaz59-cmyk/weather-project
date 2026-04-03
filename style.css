@@ -1,0 +1,86 @@
+* { 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+    font-family: 'Poppins', sans-serif; 
+}
+
+body {
+    /* Dark background fallback prevents the white-screen look */
+    background-color: #0f172a; 
+    background-image: url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?q=80&w=1600');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    transition: background-image 0.8s ease-in-out;
+}
+
+.container {
+    /* Dark glassmorphism makes white text readable every time */
+    background: rgba(15, 23, 42, 0.7); 
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 2rem;
+    border-radius: 25px;
+    width: 100%;
+    max-width: 450px;
+    text-align: center;
+    color: white;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+}
+
+.search-box { display: flex; gap: 10px; margin-bottom: 20px; }
+
+input { 
+    flex: 1; 
+    padding: 12px; 
+    border-radius: 12px; 
+    border: none; 
+    background: rgba(255,255,255,0.1); 
+    color: white; 
+    font-size: 16px;
+}
+
+button { 
+    padding: 10px 20px; 
+    border-radius: 12px; 
+    border: none; 
+    background: #38bdf8; 
+    color: white; 
+    font-weight: 600; 
+    cursor: pointer; 
+}
+
+.error { color: #fb7185; margin-bottom: 10px; font-size: 0.9rem; }
+
+#weatherIcon { width: 100px; filter: drop-shadow(0 0 10px rgba(255,255,255,0.2)); }
+.temp-container { font-size: 4rem; font-weight: 600; }
+
+.details { 
+    display: flex; 
+    justify-content: space-around; 
+    margin-top: 20px; 
+    background: rgba(255,255,255,0.05); 
+    padding: 15px; 
+    border-radius: 15px; 
+}
+
+.forecast-container { 
+    display: flex; 
+    gap: 12px; 
+    overflow-x: auto; 
+    padding: 10px 0; 
+}
+
+.forecast-card { 
+    background: rgba(255,255,255,0.1); 
+    min-width: 90px; 
+    padding: 10px; 
+    border-radius: 12px; 
+}

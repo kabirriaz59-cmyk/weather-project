@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CloudPoint Weather Pro</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="search-box">
+            <input type="text" placeholder="Enter city name..." id="cityInput">
+            <button id="searchBtn">Search</button>
+        </div>
+
+        <p id="error" class="error"></p>
+
+        <div class="weather-box" id="weatherBox" style="display: none;">
+            <div class="main-weather">
+                <img id="weatherIcon" src="" alt="Weather Icon">
+                <h1 id="cityName"></h1>
+                <p id="description"></p>
+                <div class="temp-container"><span id="temperature"></span>°C</div>
+            </div>
+            
+            <div class="details">
+                <div class="col">
+                    <span>Humidity</span>
+                    <p id="humidity"></p>
+                </div>
+                <div class="col">
+                    <span>Wind Speed</span>
+                    <p id="wind"></p>
+                </div>
+            </div>
+
+            <div class="forecast-section">
+                <h3>5-Day Forecast</h3>
+                <div class="forecast-container" id="forecastContainer"></div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
